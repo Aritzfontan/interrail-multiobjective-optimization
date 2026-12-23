@@ -28,7 +28,7 @@ Both algorithms were evaluated under an identical computational budget (**2,000 
 ### Visual Analysis
 
 ![Pareto Front and Objective Conflict](assets/pareto_front.png)
-*Empirical Pareto frontier (original Basque labels — X-axis: non-target transfers to minimize; Y-axis: target cities visited to maximize).*
+*Empirical Pareto frontier illustrating the trade-off between target cities visited (maximize) and non-target transfers (minimize).*
 
 ![Quality and Runtime Scaling Comparison](assets/scaling_comparison.png)
 *Scaling comparison across map sizes of 25–51 cities (left: target cities visited; right: runtime in seconds for MOILS vs. EDA).*
